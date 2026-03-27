@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "Slaayyy",
+    "slug": "Slaayyy",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1A1A2E"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.slaayyy.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Slaayyy needs camera access to take outfit photos",
+        "NSPhotoLibraryUsageDescription": "Slaayyy needs photo library access to pick outfit photos",
+        "NSPhotoLibraryAddUsageDescription": "Slaayyy needs access to save poster images"
+      }
+    },
+    "android": {
+      "package": "com.slaayyy.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#1A1A2E",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sharing",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Slaayyy needs access to your photos to upload outfit images.",
+          "cameraPermission": "Slaayyy needs access to your camera to take outfit photos."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Slaayyy needs access to save poster images to your gallery.",
+          "savePhotosPermission": "Slaayyy needs permission to save poster images."
+        }
+      ]
+    ]
+  }
+}
